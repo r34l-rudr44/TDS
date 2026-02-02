@@ -1,0 +1,2 @@
+# Python dependencies for the TDS API
+# Add your required packages below
